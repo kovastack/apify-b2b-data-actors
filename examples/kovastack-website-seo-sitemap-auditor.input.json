@@ -1,0 +1,9 @@
+{
+  "startUrls": [
+    "https://apify.com"
+  ],
+  "maxPagesPerSite": 3,
+  "discoverFromSitemap": true,
+  "checkInternalLinks": true,
+  "exportCsv": true
+}

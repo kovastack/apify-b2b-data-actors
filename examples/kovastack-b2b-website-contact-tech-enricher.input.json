@@ -1,0 +1,11 @@
+{
+  "websites": [
+    "https://wordpress.org",
+    "https://www.shopify.com",
+    "apify.com"
+  ],
+  "maxPagesPerWebsite": 5,
+  "detectTechStack": true,
+  "respectRobotsTxt": true,
+  "exportCsv": true
+}

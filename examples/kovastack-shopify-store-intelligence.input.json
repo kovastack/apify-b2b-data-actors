@@ -1,0 +1,8 @@
+{
+  "storeUrls": [
+    "https://www.brooklinen.com"
+  ],
+  "maxProductsPerStore": 50,
+  "enableDiff": true,
+  "exportCsv": true
+}

@@ -1,0 +1,10 @@
+{
+  "companies": [
+    "stripe",
+    "linear"
+  ],
+  "ats": "auto",
+  "remoteOnly": false,
+  "maxJobsPerCompany": 100,
+  "exportCsv": true
+}
