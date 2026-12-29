@@ -1,0 +1,184 @@
+[
+  {
+    "recordType": "job",
+    "company": "Stripe",
+    "companySlug": "stripe",
+    "ats": "greenhouse",
+    "jobId": "8509491",
+    "title": "Legal AI & Technology Partner",
+    "department": "Office of the General Counsel",
+    "team": null,
+    "location": "Chicago, IL",
+    "locations": [
+      "Chicago, IL",
+      "US"
+    ],
+    "workplaceType": "onsite",
+    "isRemote": false,
+    "employmentType": null,
+    "seniority": "Mid-level",
+    "salaryRange": null,
+    "salaryMin": null,
+    "salaryMax": null,
+    "salaryCurrency": null,
+    "buyingSignals": [
+      "Hiring AI/Data"
+    ],
+    "publishedAt": "2026-12-23T18:48:34.000Z",
+    "updatedAt": "2026-12-23T18:48:34.000Z",
+    "applyUrl": "https://stripe.com/jobs/search?gh_jid=8509491",
+    "jobUrl": "https://stripe.com/jobs/search?gh_jid=8509491"
+  },
+  {
+    "recordType": "job",
+    "company": "Stripe",
+    "companySlug": "stripe",
+    "ats": "greenhouse",
+    "jobId": "8485428",
+    "title": "Enterprise Account Executive: Platforms (Hunter) - French Speaking",
+    "department": "Account Executives (EMEA)",
+    "team": null,
+    "location": "Paris",
+    "locations": [
+      "Paris",
+      "France Locations"
+    ],
+    "workplaceType": "onsite",
+    "isRemote": false,
+    "employmentType": null,
+    "seniority": "Mid-level",
+    "salaryRange": null,
+    "salaryMin": null,
+    "salaryMax": null,
+    "salaryCurrency": null,
+    "buyingSignals": [
+      "Hiring Sales/GTM"
+    ],
+    "publishedAt": "2026-12-23T18:24:54.000Z",
+    "updatedAt": "2026-12-23T18:24:54.000Z",
+    "applyUrl": "https://stripe.com/jobs/search?gh_jid=8485428",
+    "jobUrl": "https://stripe.com/jobs/search?gh_jid=8485428"
+  },
+  {
+    "recordType": "job",
+    "company": "Stripe",
+    "companySlug": "stripe",
+    "ats": "greenhouse",
+    "jobId": "8404665",
+    "title": "Account Executive, AI Startups - Grower",
+    "department": "Startups - Account Executives (NA)",
+    "team": null,
+    "location": "San Francisco",
+    "locations": [
+      "San Francisco",
+      "US"
+    ],
+    "workplaceType": "onsite",
+    "isRemote": false,
+    "employmentType": null,
+    "seniority": "Mid-level",
+    "salaryRange": null,
+    "salaryMin": null,
+    "salaryMax": null,
+    "salaryCurrency": null,
+    "buyingSignals": [
+      "Hiring AI/Data",
+      "Hiring Sales/GTM"
+    ],
+    "publishedAt": "2026-12-23T17:30:18.000Z",
+    "updatedAt": "2026-12-23T17:30:18.000Z",
+    "applyUrl": "https://stripe.com/jobs/search?gh_jid=8404665",
+    "jobUrl": "https://stripe.com/jobs/search?gh_jid=8404665"
+  },
+  {
+    "recordType": "job",
+    "company": "Stripe",
+    "companySlug": "stripe",
+    "ats": "greenhouse",
+    "jobId": "8470904",
+    "title": "Staff Software Engineer, Network Primitives",
+    "department": "Core Connect - Eng",
+    "team": null,
+    "location": "New York, NY",
+    "locations": [
+      "New York, NY",
+      "US"
+    ],
+    "workplaceType": "onsite",
+    "isRemote": false,
+    "employmentType": null,
+    "seniority": "Staff",
+    "salaryRange": null,
+    "salaryMin": null,
+    "salaryMax": null,
+    "salaryCurrency": null,
+    "buyingSignals": [
+      "Scaling Engineering"
+    ],
+    "publishedAt": "2026-12-23T16:44:32.000Z",
+    "updatedAt": "2026-12-23T19:24:28.000Z",
+    "applyUrl": "https://stripe.com/jobs/search?gh_jid=8470904",
+    "jobUrl": "https://stripe.com/jobs/search?gh_jid=8470904"
+  },
+  {
+    "recordType": "job",
+    "company": "Stripe",
+    "companySlug": "stripe",
+    "ats": "greenhouse",
+    "jobId": "8501492",
+    "title": "Marketing Operations, Events Program Manager",
+    "department": "Marketing - Marketing Operations",
+    "team": null,
+    "location": "San Francisco, New York, Seattle, Chicago, Atlanta, Remote in the US",
+    "locations": [
+      "San Francisco, New York, Seattle, Chicago, Atlanta, Remote in the US",
+      "US"
+    ],
+    "workplaceType": "remote",
+    "isRemote": true,
+    "employmentType": null,
+    "seniority": "Lead/Manager",
+    "salaryRange": null,
+    "salaryMin": null,
+    "salaryMax": null,
+    "salaryCurrency": null,
+    "buyingSignals": [
+      "Hiring Marketing",
+      "Hiring Finance/Ops"
+    ],
+    "publishedAt": "2026-12-23T15:26:35.000Z",
+    "updatedAt": "2026-12-23T15:26:35.000Z",
+    "applyUrl": "https://stripe.com/jobs/search?gh_jid=8501492",
+    "jobUrl": "https://stripe.com/jobs/search?gh_jid=8501492"
+  },
+  {
+    "recordType": "job",
+    "company": "Stripe",
+    "companySlug": "stripe",
+    "ats": "greenhouse",
+    "jobId": "8348606",
+    "title": "Sales Manager, Velocity Platforms, Hunter",
+    "department": "GEO Sales HQ (NA)",
+    "team": null,
+    "location": "Chicago, IL",
+    "locations": [
+      "Chicago, IL",
+      "US"
+    ],
+    "workplaceType": "onsite",
+    "isRemote": false,
+    "employmentType": null,
+    "seniority": "Lead/Manager",
+    "salaryRange": null,
+    "salaryMin": null,
+    "salaryMax": null,
+    "salaryCurrency": null,
+    "buyingSignals": [
+      "Hiring Sales/GTM"
+    ],
+    "publishedAt": "2026-12-23T04:51:41.000Z",
+    "updatedAt": "2026-12-23T04:51:41.000Z",
+    "applyUrl": "https://stripe.com/jobs/search?gh_jid=8348606",
+    "jobUrl": "https://stripe.com/jobs/search?gh_jid=8348606"
+  }
+]

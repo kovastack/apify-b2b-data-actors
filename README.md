@@ -23,6 +23,10 @@ curl -X POST "https://api.apify.com/v2/acts/kovastack~kovastack-ats-b2b-hiring-i
   -d @examples/kovastack-ats-b2b-hiring-intelligence.input.json
 ```
 
+**Real sample output** (run of 27 Dec 2026, preset `stripe` + `linear`: 751 open jobs found, 130 returned, 39 remote, 11 with salary): [dataset rows](samples/ats-b2b-hiring-intelligence.dataset-sample.json) · [HIRING_SUMMARY.json](samples/ats-b2b-hiring-intelligence.HIRING_SUMMARY.sample.json)
+
+Pricing (pay per event): $0.005 per run start + $0.001 per job extracted — 1,000 jobs ≈ $1.
+
 ## B2B Website Contact & Tech Stack Enricher
 
 Give it a list of company domains; it finds contact/about/team/legal pages, extracts emails (incl. obfuscated / Cloudflare-protected), classifies them (professional / generic / free provider), picks a `bestEmail`, finds phones and 12 social networks, fingerprints 60+ technologies and scores each lead 0-100 (A-D). Respects robots.txt. Exports `LEADS.csv` + `SUMMARY.json`.

@@ -1,0 +1,263 @@
+{
+  "actor": "KovaStack ATS B2B Hiring Intelligence",
+  "generatedAt": "2026-12-27T05:15:49.243Z",
+  "input": {
+    "companies": [
+      "stripe",
+      "linear"
+    ],
+    "ats": "auto",
+    "departmentFilter": [],
+    "locationFilter": [],
+    "keywordFilter": [],
+    "remoteOnly": false,
+    "maxJobsPerCompany": 100,
+    "publishedWithinDays": null,
+    "usedPreset": false
+  },
+  "totals": {
+    "companiesRequested": 2,
+    "companiesResolved": 2,
+    "companiesFailed": 0,
+    "openJobsFound": 751,
+    "jobsReturned": 130,
+    "remoteJobsReturned": 39,
+    "jobsWithSalaryReturned": 11,
+    "byAts": {
+      "ashby": 1,
+      "greenhouse": 1
+    },
+    "chargeLimitReached": false
+  },
+  "companies": [
+    {
+      "recordType": "company",
+      "company": "Stripe",
+      "companySlug": "stripe",
+      "input": "stripe",
+      "ats": "greenhouse",
+      "status": "OK",
+      "detectedAutomatically": true,
+      "totalOpenJobs": 721,
+      "jobsMatchingFilters": 721,
+      "jobsReturned": 100,
+      "departments": {
+        "Account Executives (EMEA)": 37,
+        "Account Executives (APAC)": 25,
+        "General University": 20,
+        "Customer Success Management": 16,
+        "Product Design": 15,
+        "Product Sales - MaaS": 15
+      },
+      "topDepartments": [
+        {
+          "department": "Account Executives (EMEA)",
+          "jobs": 37
+        },
+        {
+          "department": "Account Executives (APAC)",
+          "jobs": 25
+        },
+        {
+          "department": "General University",
+          "jobs": 20
+        },
+        {
+          "department": "Customer Success Management",
+          "jobs": 16
+        },
+        {
+          "department": "Product Design",
+          "jobs": 15
+        }
+      ],
+      "workplaceBreakdown": {
+        "onsite": 610,
+        "remote": 109,
+        "hybrid": 2
+      },
+      "remoteJobs": 109,
+      "hybridJobs": 2,
+      "remoteSharePercent": 15.1,
+      "seniorityBreakdown": {
+        "Mid-level": 385,
+        "Lead/Manager": 213,
+        "Staff": 56,
+        "Junior": 26,
+        "Head/VP": 20,
+        "Intern": 15,
+        "Senior": 4,
+        "Director": 1
+      },
+      "locationsCount": 251,
+      "jobsWithSalary": 4,
+      "salaryDisclosurePercent": 0.6,
+      "buyingSignals": [
+        {
+          "signal": "Hiring Sales/GTM",
+          "jobs": 256,
+          "sharePercent": 35.5
+        },
+        {
+          "signal": "Scaling Engineering",
+          "jobs": 211,
+          "sharePercent": 29.3
+        },
+        {
+          "signal": "Hiring Finance/Ops",
+          "jobs": 117,
+          "sharePercent": 16.2
+        },
+        {
+          "signal": "Hiring Security/Compliance",
+          "jobs": 76,
+          "sharePercent": 10.5
+        },
+        {
+          "signal": "Hiring Product/Design",
+          "jobs": 64,
+          "sharePercent": 8.9
+        },
+        {
+          "signal": "Hiring Marketing",
+          "jobs": 54,
+          "sharePercent": 7.5
+        },
+        {
+          "signal": "Hiring AI/Data",
+          "jobs": 40,
+          "sharePercent": 5.5
+        },
+        {
+          "signal": "Leadership Expansion",
+          "jobs": 22,
+          "sharePercent": 3.1
+        }
+      ],
+      "topBuyingSignals": [
+        "Hiring Sales/GTM",
+        "Scaling Engineering",
+        "Hiring Finance/Ops"
+      ],
+      "hiringMomentum": "HIGH",
+      "newestPublishedAt": "2026-12-23T18:48:34.000Z",
+      "oldestPublishedAt": "2023-11-01T17:50:50.000Z",
+      "sourceEndpoint": "https://boards-api.greenhouse.io/v1/boards/stripe/jobs?content=true",
+      "attempts": [
+        {
+          "ats": "greenhouse",
+          "status": 200,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "recordType": "company",
+      "company": "Linear",
+      "companySlug": "linear",
+      "input": "linear",
+      "ats": "ashby",
+      "status": "OK",
+      "detectedAutomatically": true,
+      "totalOpenJobs": 30,
+      "jobsMatchingFilters": 30,
+      "jobsReturned": 30,
+      "departments": {
+        "GTM": 16,
+        "Product": 13,
+        "Operations": 1
+      },
+      "topDepartments": [
+        {
+          "department": "GTM",
+          "jobs": 16
+        },
+        {
+          "department": "Product",
+          "jobs": 13
+        },
+        {
+          "department": "Operations",
+          "jobs": 1
+        }
+      ],
+      "workplaceBreakdown": {
+        "remote": 27,
+        "hybrid": 3
+      },
+      "remoteJobs": 27,
+      "hybridJobs": 3,
+      "remoteSharePercent": 90,
+      "seniorityBreakdown": {
+        "Mid-level": 15,
+        "Lead/Manager": 8,
+        "Staff": 7
+      },
+      "locationsCount": 4,
+      "jobsWithSalary": 11,
+      "salaryDisclosurePercent": 36.7,
+      "buyingSignals": [
+        {
+          "signal": "Hiring Sales/GTM",
+          "jobs": 16,
+          "sharePercent": 53.3
+        },
+        {
+          "signal": "Scaling Engineering",
+          "jobs": 11,
+          "sharePercent": 36.7
+        },
+        {
+          "signal": "Hiring Marketing",
+          "jobs": 8,
+          "sharePercent": 26.7
+        },
+        {
+          "signal": "Hiring Product/Design",
+          "jobs": 7,
+          "sharePercent": 23.3
+        },
+        {
+          "signal": "Hiring AI/Data",
+          "jobs": 1,
+          "sharePercent": 3.3
+        },
+        {
+          "signal": "Hiring Finance/Ops",
+          "jobs": 1,
+          "sharePercent": 3.3
+        }
+      ],
+      "topBuyingSignals": [
+        "Hiring Sales/GTM",
+        "Scaling Engineering",
+        "Hiring Marketing"
+      ],
+      "hiringMomentum": "HIGH",
+      "newestPublishedAt": "2026-12-15T22:12:25.737Z",
+      "oldestPublishedAt": "2021-04-27T20:13:45.158Z",
+      "sourceEndpoint": "https://api.ashbyhq.com/posting-api/job-board/linear?includeCompensation=true",
+      "attempts": [
+        {
+          "ats": "greenhouse",
+          "status": 404,
+          "reason": "NOT_FOUND"
+        },
+        {
+          "ats": "lever",
+          "status": 404,
+          "reason": "NOT_FOUND"
+        },
+        {
+          "ats": "ashby",
+          "status": 200,
+          "reason": null
+        }
+      ]
+    }
+  ],
+  "exports": {
+    "jobsCsv": "JOBS.csv",
+    "summary": "HIRING_SUMMARY.json"
+  }
+}
