@@ -1,0 +1,149 @@
+[
+  {
+    "recordType": "lead",
+    "inputUrl": "https://apify.com",
+    "domain": "apify.com",
+    "finalUrl": "https://apify.com/",
+    "status": "OK",
+    "error": null,
+    "companyName": "Apify",
+    "title": "Apify: Marketplace of ready-to-run tools for AI",
+    "description": "Thousands of tools to automate your business. Get real-time web data, track competitors, generate leads, and integrate your apps and AI agents.",
+    "language": "en",
+    "bestEmail": "events@apify.com",
+    "bestEmailType": "professional",
+    "emails": [
+      {
+        "email": "events@apify.com",
+        "type": "professional",
+        "score": 95,
+        "sources": [
+          "mailto",
+          "text"
+        ],
+        "foundOn": [
+          "https://apify.com/contact"
+        ]
+      },
+      {
+        "email": "outreach@apify.com",
+        "type": "professional",
+        "score": 95,
+        "sources": [
+          "mailto",
+          "text"
+        ],
+        "foundOn": [
+          "https://apify.com/contact"
+        ]
+      },
+      {
+        "email": "hello@apify.com",
+        "type": "generic",
+        "score": 75,
+        "sources": [
+          "mailto",
+          "text"
+        ],
+        "foundOn": [
+          "https://apify.com/contact"
+        ]
+      },
+      {
+        "email": "support@apify.com",
+        "type": "generic",
+        "score": 75,
+        "sources": [
+          "text"
+        ],
+        "foundOn": [
+          "https://apify.com/",
+          "https://apify.com/contact",
+          "https://apify.com/contact-sales"
+        ]
+      },
+      {
+        "email": "john.wick@thecontinental.com",
+        "type": "external",
+        "score": 55,
+        "sources": [
+          "text"
+        ],
+        "foundOn": [
+          "https://apify.com/contact-sales"
+        ]
+      }
+    ],
+    "phones": [],
+    "socials": {
+      "discord": [
+        "https://discord.com/invite/jyEM2PRvMU",
+        "https://discord.gg/w3e2v7rWDw"
+      ],
+      "github": [
+        "https://github.com/apify/crawlee",
+        "https://github.com/apify"
+      ],
+      "linkedin": [
+        "https://linkedin.com/company/apify"
+      ],
+      "tiktok": [
+        "https://tiktok.com/@apifytech",
+        "https://tiktok.com/@apifyoffice"
+      ]
+    },
+    "techStack": {
+      "cms": [
+        "HubSpot CMS"
+      ],
+      "ecommerce": [],
+      "analytics": [
+        "Google Tag Manager"
+      ],
+      "marketing": [
+        "HubSpot Marketing"
+      ],
+      "chat": [
+        "Intercom"
+      ],
+      "payments": [],
+      "frameworks": [
+        "Next.js",
+        "Bootstrap"
+      ],
+      "hostingCdn": []
+    },
+    "techCount": 6,
+    "ecommercePlatform": null,
+    "contactPageUrl": "https://apify.com/contact",
+    "aboutPageUrl": "https://apify.com/about",
+    "legalPageUrl": "https://docs.apify.com/legal",
+    "careersPageUrl": "https://apify.com/jobs",
+    "hiringSignal": true,
+    "hasContactForm": true,
+    "hasSitemap": true,
+    "pagesCrawled": 3,
+    "pagesVisited": [
+      {
+        "url": "https://apify.com/",
+        "category": "home",
+        "status": 200
+      },
+      {
+        "url": "https://apify.com/contact",
+        "category": "contact",
+        "status": 200,
+        "ok": true
+      },
+      {
+        "url": "https://apify.com/contact-sales",
+        "category": "contact",
+        "status": 200,
+        "ok": true
+      }
+    ],
+    "leadScore": 82,
+    "leadGrade": "A",
+    "enrichedAt": "2026-12-27T00:50:56.009Z"
+  }
+]
