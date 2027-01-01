@@ -41,6 +41,8 @@ curl -X POST "https://api.apify.com/v2/acts/kovastack~kovastack-b2b-website-cont
   -d @examples/kovastack-b2b-website-contact-tech-enricher.input.json
 ```
 
+**Real sample output** (run of 27 Dec 2026): [dataset rows](samples/b2b-website-contact-tech-enricher.dataset-sample.json) — best email, phones, socials, tech stack and lead score per domain.
+
 ## Shopify Store Intelligence (catalog, price & stock changes)
 
 Lightweight HTTP extraction of any public Shopify catalog (products, variants, prices, stock) with built-in change detection between runs: NEW_PRODUCT, PRICE_DROP, PRICE_INCREASE, OUT_OF_STOCK, BACK_IN_STOCK, REMOVED_PRODUCT. Schedule it daily for competitor price monitoring. Exports `CATALOG.csv`, `CHANGES.csv`, `SUMMARY.json`.
@@ -55,6 +57,8 @@ curl -X POST "https://api.apify.com/v2/acts/kovastack~kovastack-shopify-store-in
   -d @examples/kovastack-shopify-store-intelligence.input.json
 ```
 
+**Real sample output** (run of 27 Dec 2026): [dataset rows](samples/shopify-store-intelligence.dataset-sample.json) — one row per variant with price, compare-at price and stock.
+
 ## Website SEO, Sitemap & Meta Auditor
 
 Discovers pages from sitemap.xml, audits titles, meta descriptions, headings, canonical, robots, Open Graph, structured data, internal links and status codes, and gives each page a 0-100 score (A-D) with concrete fixes. Exports `SEO_AUDIT.csv` + `SUMMARY.json`.
@@ -68,6 +72,8 @@ curl -X POST "https://api.apify.com/v2/acts/kovastack~kovastack-website-seo-site
   -H "Content-Type: application/json" \
   -d @examples/kovastack-website-seo-sitemap-auditor.input.json
 ```
+
+**Real sample output** (run of 27 Dec 2026): [dataset rows](samples/website-seo-sitemap-auditor.dataset-sample.json) — per-page score, grade, issues and fixes.
 
 ## FAQ
 
